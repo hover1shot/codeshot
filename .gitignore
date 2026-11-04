@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
+tests/
+.pytest_cache/
+codeshot.png
+*.png
+!assets/*.png
+.DS_Store
+.vscode/
+.idea/
