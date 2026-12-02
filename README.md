@@ -2,6 +2,8 @@
 
 CLI tool for generating PNG screenshots from source code files or ANSI terminal output. Built with `rich`, `resvg-py`, and `pillow`, packaged into a standalone binary via PyInstaller.
 
+![codeshot example](docs/example.png)
+
 ## Install
 
 Requires Python 3.11+.

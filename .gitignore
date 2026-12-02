@@ -12,6 +12,7 @@ tests/
 codeshot.png
 *.png
 !assets/*.png
+!docs/*.png
 .DS_Store
 .vscode/
 .idea/
